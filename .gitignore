@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Archives (already extracted or for reference only)
+*.zip
+
+# Arduino build artifacts
+build/
+*.hex
+*.elf
+*.map
+
+# IDE
+.vscode/
